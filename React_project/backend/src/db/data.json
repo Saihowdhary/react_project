@@ -1,0 +1,162 @@
+{
+  "users": [
+    {
+      "id": 1793785998998,
+      "name": "Arjun",
+      "password": "Arjun@1234"
+    },
+    {
+      "id": 1793786246183,
+      "name": "Sai",
+      "password": "Sai@1234"
+    },
+    {
+      "id": 1793786825613,
+      "name": "Vinay",
+      "password": "arjun"
+    },
+    {
+      "id": 1793796183565,
+      "name": "Venkat",
+      "password": "arjn"
+    },
+    {
+      "id": 1793796218306,
+      "name": "Venkat1",
+      "password": "arjn"
+    },
+    {
+      "id": 1794822870310,
+      "name": "Thanya",
+      "password": "Thanya@1234"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "price": 499,
+      "stock": 21,
+      "image": "🖱️"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "price": 2499,
+      "stock": 9,
+      "image": "⌨️"
+    },
+    {
+      "id": 3,
+      "name": "USB-C Hub",
+      "price": 1299,
+      "stock": 14,
+      "image": "🔌"
+    },
+    {
+      "id": 4,
+      "name": "Noise Cancelling Headphones",
+      "price": 4999,
+      "stock": 4,
+      "image": "🎧"
+    },
+    {
+      "id": 5,
+      "name": "27\" Monitor",
+      "price": 15999,
+      "stock": 8,
+      "image": "🖥️"
+    },
+    {
+      "id": 6,
+      "name": "Laptop Stand",
+      "price": 899,
+      "stock": 20,
+      "image": "💻"
+    },
+    {
+      "id": 7,
+      "name": "Smartphone",
+      "price": 18999,
+      "stock": 12,
+      "image": "📱"
+    },
+    {
+      "id": 8,
+      "name": "Smart Watch",
+      "price": 3499,
+      "stock": 18,
+      "image": "⌚"
+    },
+    {
+      "id": 9,
+      "name": "Bluetooth Speaker",
+      "price": 1999,
+      "stock": 22,
+      "image": "🔊"
+    },
+    {
+      "id": 10,
+      "name": "External Hard Drive",
+      "price": 4299,
+      "stock": 16,
+      "image": "💽"
+    },
+    {
+      "id": 11,
+      "name": "Webcam",
+      "price": 2199,
+      "stock": 9,
+      "image": "📷"
+    },
+    {
+      "id": 12,
+      "name": "Gaming Chair",
+      "price": 9999,
+      "stock": 6,
+      "image": "🪑"
+    },
+    {
+      "id": 13,
+      "name": "Router",
+      "price": 2599,
+      "stock": 14,
+      "image": "📶"
+    },
+    {
+      "id": 14,
+      "name": "Power Bank",
+      "price": 1499,
+      "stock": 30,
+      "image": "🔋"
+    },
+    {
+      "id": 15,
+      "name": "Tablet",
+      "price": 21999,
+      "stock": 7,
+      "image": "📲"
+    },
+    {
+      "id": 16,
+      "name": "Printer",
+      "price": 8999,
+      "stock": 5,
+      "image": "🖨️"
+    },
+    {
+      "id": 17,
+      "name": "Desk Lamp",
+      "price": 699,
+      "stock": 25,
+      "image": "💡"
+    },
+    {
+      "id": 18,
+      "name": "Office Chair",
+      "price": 7499,
+      "stock": 10,
+      "image": "🪑"
+    }
+  ]
+}
